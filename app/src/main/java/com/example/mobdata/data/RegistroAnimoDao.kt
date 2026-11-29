@@ -7,12 +7,7 @@ import androidx.room.Query
 import androidx.room.Update
 import kotlinx.coroutines.flow.Flow
 
-// ==========================================
 // DAO CRUD de registros_animo.
-// Create -> insertar | Read -> obtenerTodos / obtenerPorId
-// Update -> actualizar | Delete -> eliminar / eliminarPorId
-// obtenerTodos devuelve un Flow: la UI se actualiza sola cuando la tabla cambia.
-// ==========================================
 @Dao
 interface RegistroAnimoDao {
 

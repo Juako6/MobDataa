@@ -1,10 +1,6 @@
 package com.example.mobdata.model
 
-// ==========================================
-// REGLAS PURAS de credenciales y sesión (RF01).
-// Sin dependencias de Android para poder probarse en JVM,
-// igual que Validaciones. Las usa UsuarioRepository y SesionManager.
-// ==========================================
+// REGLAS PURAS de credenciales y sesión .
 object Credenciales {
 
     const val MSG_ALIAS_OCUPADO =

@@ -11,10 +11,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-// ==========================================
-// VIEWMODEL (RF10): consulta del catálogo de contenidos
-// (guías DBT y lecturas psicoeducativas guardadas en Room)
-// ==========================================
+// Consulta del catálogo de contenidos
 class CatalogoViewModel(app: Application) : AndroidViewModel(app) {
 
     private val repositorio = RegistroRepository(AppDatabase.obtener(app))

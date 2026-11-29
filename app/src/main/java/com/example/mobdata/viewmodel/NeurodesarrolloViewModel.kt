@@ -14,9 +14,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-// ==========================================
-// VIEWMODEL (RF02): registro de Neurodesarrollo (crear y editar)
-// ==========================================
+// Registro de Neurodesarrollo (crear y editar)
 class NeurodesarrolloViewModel(app: Application) : AndroidViewModel(app) {
 
     private val repositorio = RegistroRepository(AppDatabase.obtener(app))

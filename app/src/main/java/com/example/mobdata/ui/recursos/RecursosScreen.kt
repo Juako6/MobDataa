@@ -58,10 +58,7 @@ import com.example.mobdata.ui.theme.Teal
 import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.viewmodel.CatalogoViewModel
 
-// ==========================================
-// PANTALLA (RF10): biblioteca de recursos y administración del catálogo.
-// Guías de habilidades DBT y lecturas psicoeducativas leídas desde Room.
-// ==========================================
+// Biblioteca de recursos y administración del catálogo.
 @Composable
 fun RecursosScreen(viewModel: CatalogoViewModel, esAdmin: Boolean = false) {
     val contenidos by viewModel.contenidos.collectAsState()

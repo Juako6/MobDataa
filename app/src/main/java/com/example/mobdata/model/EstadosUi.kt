@@ -1,11 +1,8 @@
 package com.example.mobdata.model
 
-// ==========================================
 // ESTADOS OBSERVABLES de la UI (los consumen los ViewModel)
-// idEdicion = 0 -> registro nuevo | idEdicion > 0 -> editando ese registro
-// ==========================================
 
-// ---- Estado de ánimo ----
+// Estado de ánimo
 data class EstadoFormularioAnimo(
     val emocionSeleccionada: String = "",
     val intensidad: Int = 0,
@@ -18,7 +15,7 @@ data class EstadoFormularioAnimo(
     val modoEdicion: Boolean get() = idEdicion != 0L
 }
 
-// ---- Neurodesarrollo (RF02) ----
+// Neurodesarrollo (RF02)
 data class EstadoFormularioNeuro(
     val rutina: String = "",
     val organizacionTareas: String = "",
@@ -33,7 +30,7 @@ data class EstadoFormularioNeuro(
     val modoEdicion: Boolean get() = idEdicion != 0L
 }
 
-// ---- Habilidades DBT (RF03) ----
+// Habilidades DBT (RF03)
 data class EstadoFormularioDbt(
     val habilidad: String = "",
     val categoria: String = "",
@@ -48,7 +45,7 @@ data class EstadoFormularioDbt(
     val modoEdicion: Boolean get() = idEdicion != 0L
 }
 
-// ---- Login / Registro (RF01) ----
+// Login / Registro (RF01)
 // El modo activo lo decide `esRegistro`. En ambos modos se usan
 // los mismos campos; la contraseña solo existe en memoria y nunca se persiste en claro.
 data class EstadoLogin(

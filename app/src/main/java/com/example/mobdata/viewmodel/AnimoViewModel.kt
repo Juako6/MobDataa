@@ -14,10 +14,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-// ==========================================
-// VIEWMODEL: formulario de estado de ánimo (crear y editar).
-// SCREEN -> evento -> VIEWMODEL -> validación -> Repository -> Room -> estado -> SCREEN
-// ==========================================
+// Formulario de estado de ánimo (crear y editar).
 class AnimoViewModel(app: Application) : AndroidViewModel(app) {
 
     private val repositorio = RegistroRepository(AppDatabase.obtener(app))

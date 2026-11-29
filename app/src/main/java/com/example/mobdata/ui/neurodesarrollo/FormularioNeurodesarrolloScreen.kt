@@ -31,9 +31,7 @@ import com.example.mobdata.ui.theme.Paper
 import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.viewmodel.NeurodesarrolloViewModel
 
-// ==========================================
-// PANTALLA (RF02): registro de Neurodesarrollo (crear / editar)
-// ==========================================
+// Registro de Neurodesarrollo (crear / editar)
 @Composable
 fun FormularioNeurodesarrolloScreen(
     viewModel: NeurodesarrolloViewModel,

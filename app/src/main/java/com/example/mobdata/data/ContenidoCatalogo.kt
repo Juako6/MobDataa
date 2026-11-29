@@ -3,10 +3,7 @@ package com.example.mobdata.data
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-// ==========================================
-// ENTIDAD ROOM (RF10): catálogo de contenidos administrados centralmente
-// (guías de habilidades DBT y textos psicoeducativos).
-// ==========================================
+// Catálogo de contenidos administrados centralmente
 object TiposContenido {
     const val HABILIDAD_DBT = "HABILIDAD_DBT"
     const val PSICOEDUCATIVO = "PSICOEDUCATIVO"

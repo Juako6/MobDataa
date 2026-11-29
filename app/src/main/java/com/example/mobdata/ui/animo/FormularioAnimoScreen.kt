@@ -31,10 +31,7 @@ import com.example.mobdata.viewmodel.AnimoViewModel
 
 private val EMOCIONES = listOf("Calma", "Tristeza", "Ansiedad", "Enojo", "Alegría")
 
-// ==========================================
-// PANTALLA: Formulario de estado de ánimo (crear / editar)
-// registroId = 0 -> registro nuevo | registroId > 0 -> editar ese registro
-// ==========================================
+// Formulario de estado de ánimo (crear / editar)
 @Composable
 fun FormularioAnimoScreen(
     viewModel: AnimoViewModel,

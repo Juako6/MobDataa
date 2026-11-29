@@ -4,11 +4,7 @@ import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-// ==========================================
-// ENTIDAD ROOM (RF02): registro del módulo Neurodesarrollo.
-// Rutina, organización de tareas, episodio de sobrecarga/autorregulación,
-// estrategia utilizada y resultado percibido (1 a 5).
-// ==========================================
+// Registro del módulo Neurodesarrollo.
 @Entity(tableName = "registros_neurodesarrollo")
 data class RegistroNeurodesarrollo(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,

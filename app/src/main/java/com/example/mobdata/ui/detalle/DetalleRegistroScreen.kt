@@ -48,11 +48,7 @@ import com.example.mobdata.ui.theme.Teal
 import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.viewmodel.HistorialViewModel
 
-// ==========================================
-// PANTALLA (RF04): detalle de un registro con EDITAR y ELIMINAR.
-// Recibe ámbito + id por argumentos de navegación y busca el registro
-// en el estado reactivo (Room).
-// ==========================================
+// Detalle de un registro con EDITAR y ELIMINAR.
 @Composable
 fun DetalleRegistroScreen(
     ambito: Ambito,

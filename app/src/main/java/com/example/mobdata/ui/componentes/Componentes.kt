@@ -70,11 +70,7 @@ import com.example.mobdata.ui.theme.Teal
 import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.util.Notificaciones
 
-// ==========================================
 // COMPONENTES REUTILIZABLES de los formularios y el historial.
-// Lenguaje visual institucional: tarjetas blancas, bordes suaves,
-// verde profundo como color de marca y acento.
-// ==========================================
 
 // Encabezado con botón de retorno
 @Composable

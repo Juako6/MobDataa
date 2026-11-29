@@ -4,12 +4,7 @@ import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
 
-// ==========================================
-// ENTIDAD ROOM (RF01): cuenta local de acceso.
-// La contraseña nunca se guarda en texto plano: se almacena
-// su hash BCrypt (con sal) calculado en el dispositivo.
-// El alias es único: se indexa y no admite dos cuentas iguales.
-// ==========================================
+// Cuenta local de acceso.
 @Entity(
     tableName = "usuarios",
     indices = [Index(value = ["alias"], unique = true)]

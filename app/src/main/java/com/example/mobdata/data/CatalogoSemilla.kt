@@ -1,10 +1,6 @@
 package com.example.mobdata.data
 
-// ==========================================
-// CONTENIDO INICIAL del catálogo (RF10).
-// Los ids son fijos: cargar la semilla dos veces es inofensivo (REPLACE).
-// Textos de carácter educativo; no constituyen diagnóstico ni tratamiento.
-// ==========================================
+// CONTENIDO INICIAL del catálogo .
 object CatalogoSemilla {
 
     private const val MINDFULNESS = "Mindfulness"
@@ -20,7 +16,7 @@ object CatalogoSemilla {
         ContenidoCatalogo(id, TiposContenido.PSICOEDUCATIVO, LECTURA, titulo, descripcion)
 
     val contenidos: List<ContenidoCatalogo> = listOf(
-        // ---- Mindfulness ----
+        // Mindfulness
         habilidad(1, MINDFULNESS, "Observar",
             "Prestar atención a lo que ocurre ahora (sonidos, sensaciones, pensamientos) sin intentar cambiarlo ni juzgarlo."),
         habilidad(2, MINDFULNESS, "Describir",
@@ -30,7 +26,7 @@ object CatalogoSemilla {
         habilidad(4, MINDFULNESS, "Mente sabia",
             "Buscar el equilibrio entre la mente emocional y la mente racional antes de decidir cómo actuar."),
 
-        // ---- Tolerancia al malestar ----
+        // Tolerancia al malestar
         habilidad(5, MALESTAR, "Respiración pausada",
             "Respirar lento y alargar la exhalación para ayudar al cuerpo a bajar la activación."),
         habilidad(6, MALESTAR, "Distracción",
@@ -42,7 +38,7 @@ object CatalogoSemilla {
         habilidad(9, MALESTAR, "Aceptación radical",
             "Reconocer la realidad tal como es en este momento, sin aprobarla, para dejar de gastar energía en resistirla."),
 
-        // ---- Regulación emocional ----
+        // Regulación emocional
         habilidad(10, REGULACION, "Identificar y nombrar emociones",
             "Ponerle nombre a lo que sientes y notar qué lo desencadenó, cómo se siente en el cuerpo y qué impulso trae."),
         habilidad(11, REGULACION, "Verificar los hechos",
@@ -54,7 +50,7 @@ object CatalogoSemilla {
         habilidad(14, REGULACION, "Cuidar el cuerpo (PLEASE)",
             "Cuidar sueño, alimentación y actividad física para reducir la vulnerabilidad emocional cotidiana."),
 
-        // ---- Efectividad interpersonal ----
+        // Efectividad interpersonal
         habilidad(15, INTERPERSONAL, "DEAR MAN",
             "Pedir algo o decir que no con claridad: describir, expresar, afirmar, reforzar, mantenerse atento, aparentar confianza y negociar."),
         habilidad(16, INTERPERSONAL, "GIVE",
@@ -62,7 +58,7 @@ object CatalogoSemilla {
         habilidad(17, INTERPERSONAL, "FAST",
             "Cuidar el respeto por uno mismo: ser justo, no pedir disculpas en exceso, mantener tus valores y ser veraz."),
 
-        // ---- Lecturas psicoeducativas ----
+        // Lecturas psicoeducativas
         lectura(101, "¿Qué es el autorregistro?",
             "Anotar brevemente cómo te sientes y qué hiciste ayuda a descubrir patrones con el tiempo. Mientras más cerca del momento registres, más fiel es el recuerdo. No necesitas escribir mucho: las escalas de 1 a 5 existen para que sea rápido."),
         lectura(102, "Sobrecarga y autorregulación",

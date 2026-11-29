@@ -6,10 +6,7 @@ import androidx.compose.material.icons.filled.Handyman
 import androidx.compose.material.icons.filled.Mood
 import androidx.compose.ui.graphics.vector.ImageVector
 
-// ==========================================
 // ÁMBITOS (módulos) de autorregistro de la app.
-// El icono es un vector de Material Icons (antes era un emoji).
-// ==========================================
 enum class Ambito(
     val etiqueta: String,
     val icono: ImageVector,

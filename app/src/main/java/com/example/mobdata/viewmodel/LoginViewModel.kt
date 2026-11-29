@@ -17,12 +17,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import org.json.JSONArray
 
-// ==========================================
-// VIEWMODEL: login y registro con alias + contraseña local (RF01).
-// PANTALLA -> evento -> VIEWMODEL -> Validaciones -> Repository -> Room -> estado -> PANTALLA
-// La contraseña en claro solo vive en este estado en memoria: nunca se
-// guarda ni se registra en texto. El alias y el hash sí llegan al Repository.
-// ==========================================
+// Login y registro con alias + contraseña local .
 class LoginViewModel(app: Application) : AndroidViewModel(app) {
 
     private val repositorio = UsuarioRepository(AppDatabase.obtener(app))
@@ -43,8 +38,7 @@ class LoginViewModel(app: Application) : AndroidViewModel(app) {
         _estado.value = _estado.value.copy(confirmacionPassword = texto, mensajeError = null)
     }
 
-    // Alterna entre "iniciar sesión" y "crear cuenta" y limpia la contraseña
-    // escrita para no reutilizarla por error en el otro modo.
+    // Cambia entre login y registro
     fun cambiarModo(esRegistro: Boolean) {
         _estado.value = _estado.value.copy(
             esRegistro = esRegistro,
@@ -54,17 +48,16 @@ class LoginViewModel(app: Application) : AndroidViewModel(app) {
         )
     }
 
-    // Valida y ejecuta la acción del modo activo.
-    // onExito recibe el Usuario autenticado (o recién registrado).
+    // Procesa login o registro
     fun enviar(onExito: (Usuario) -> Unit) {
         val e = _estado.value
         if (e.cargando) return
 
-        // 2) Acceso a datos fuera del hilo principal
+        // Autenticación en Room
         _estado.value = e.copy(cargando = true, mensajeError = null)
         viewModelScope.launch {
             try {
-                // 0) Si no es registro, primero intentamos autenticar como personal (vía API Retrofit o fallback JSON)
+                // Valida credenciales de personal (API o local)
                 if (!e.esRegistro) {
                     val cuentaPersonal = autenticarCuentaPersonal(e.alias, e.password)
                     if (cuentaPersonal != null) {
@@ -113,7 +106,7 @@ class LoginViewModel(app: Application) : AndroidViewModel(app) {
             if (it == "tombernal@mobdata.healt") "tombernal@mobdata.health" else it
         }
 
-        // 1) Intentar consultar vía UsuariosApiService (Retrofit)
+        // Consulta a la API REST
         try {
             val remotos = usuariosRemotosRepo.obtenerUsuarios()
             val coincidencia = remotos.find {
@@ -126,7 +119,7 @@ class LoginViewModel(app: Application) : AndroidViewModel(app) {
             // Si no hay red, continuamos al fallback local en assets
         }
 
-        // 2) Fallback local: assets/cuentas_personal.json
+        // Fallback offline si no hay red
         return try {
             val jsonText = getApplication<Application>().assets
                 .open("cuentas_personal.json")

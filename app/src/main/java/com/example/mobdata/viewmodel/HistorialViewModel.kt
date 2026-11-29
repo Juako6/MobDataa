@@ -23,10 +23,7 @@ sealed interface EstadoSync {
     data class Error(val mensaje: String) : EstadoSync
 }
 
-// ==========================================
-// VIEWMODEL (RF04): historial unificado, filtro por ámbito y eliminación.
-// Los listados son null mientras Room no ha emitido la primera lectura.
-// ==========================================
+// Historial unificado, filtro por ámbito y eliminación.
 class HistorialViewModel(app: Application) : AndroidViewModel(app) {
 
     private val repositorio = RegistroRepository(AppDatabase.obtener(app))

@@ -10,10 +10,7 @@ import androidx.compose.ui.Modifier
 import com.example.mobdata.navigation.AppNavigation
 import com.example.mobdata.ui.theme.MobDataTheme
 
-// ==========================================
-// ACTIVITY raíz: solo infla la app.
-// Pantallas, ViewModel, modelo y navegación viven en sus paquetes (MVVM)
-// ==========================================
+// Solo infla la app.
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

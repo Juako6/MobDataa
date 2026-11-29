@@ -1,11 +1,6 @@
 package com.example.mobdata.model
 
-// ==========================================
 // REGLAS DE VALIDACIÓN puras (sin dependencias de Android,
-// por eso se pueden probar con tests unitarios JVM).
-// Cada función devuelve el mensaje de error o null si todo es válido.
-// Ningún registro incompleto o inválido llega a Room.
-// ==========================================
 object Validaciones {
 
     const val ALIAS_MIN = 3
@@ -58,7 +53,7 @@ object Validaciones {
 
     private fun escalaValida(valor: Int) = valor in 1..5
 
-    // ---------- RF01: alias de ingreso ----------
+    // RF01: alias de ingreso
     fun validarAlias(alias: String): String? {
         val limpio = alias.trim()
         return when {
@@ -72,7 +67,7 @@ object Validaciones {
         }
     }
 
-    // ---------- RF01: contraseña local ----------
+    // RF01: contraseña local
     // La contraseña NO pasa por la detección de datos personales ni de alias:
     // es un secreto y se guarda hasheada, no como texto en claro.
     fun validarPassword(password: String): String? {
@@ -102,11 +97,11 @@ object Validaciones {
         else -> null
     }
 
-    // ---------- RF01: alias ya registrado ----------
+    // RF01: alias ya registrado
     fun validarAliasDisponible(alias: String, existe: Boolean): String? =
         if (existe) "Ese alias ya está registrado. Elige otro o inicia sesión." else null
 
-    // ---------- Estado de ánimo ----------
+    // Estado de ánimo
     fun validarCheckIn(emocion: String, intensidad: Int, nota: String = ""): String? = when {
         emocion.isEmpty() ->
             "Debes seleccionar una emoción."
@@ -115,7 +110,7 @@ object Validaciones {
         else -> validarTextoOpcional(nota, "La nota")
     }
 
-    // ---------- RF02: Neurodesarrollo ----------
+    // RF02: Neurodesarrollo
     fun validarNeurodesarrollo(
         rutina: String,
         organizacionTareas: String,
@@ -129,7 +124,7 @@ object Validaciones {
             ?: validarTextoObligatorio(estrategia, "La estrategia utilizada")
             ?: (if (!escalaValida(resultado)) "Indica el resultado percibido (1 al 5)." else null)
 
-    // ---------- RF03: Habilidades DBT ----------
+    // RF03: Habilidades DBT
     fun validarDbt(
         habilidad: String,
         situacion: String,

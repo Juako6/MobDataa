@@ -4,11 +4,7 @@ import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-// ==========================================
-// ENTIDAD ROOM (RF03): diario de habilidades DBT.
-// La habilidad se elige del catálogo; se guarda su nombre y categoría
-// para que el registro siga siendo legible aunque el catálogo cambie.
-// ==========================================
+// Diario de habilidades DBT.
 @Entity(tableName = "registros_dbt")
 data class RegistroDbt(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,

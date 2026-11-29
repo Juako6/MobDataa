@@ -4,12 +4,7 @@ import android.content.Context
 import androidx.core.content.edit
 import com.example.mobdata.model.Credenciales
 
-// ==========================================
-// SESIÓN (RF01): recuerda al usuario que inició sesión en el dispositivo.
-// Guarda el alias y el id de la cuenta, y una marca de expiración.
-// No guarda la contraseña ni su hash: solo la identidad para no
-// volver a pedir credenciales en cada arranque (RNF: usabilidad).
-// ==========================================
+// SESIÓN : recuerda al usuario que inició sesión en el dispositivo.
 object SesionManager {
 
     private const val PREFS = "LemacPrefs"

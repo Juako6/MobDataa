@@ -55,10 +55,7 @@ import com.example.mobdata.viewmodel.CatalogoViewModel
 import com.example.mobdata.viewmodel.HistorialViewModel
 import androidx.compose.material.icons.filled.Person
 
-// ==========================================
-// PANTALLA: Dashboard con pestañas Inicio / Historial / Recursos.
-// La pestaña activa vive en la navegación (se conserva al volver de un formulario).
-// ==========================================
+// Dashboard con pestañas Inicio / Historial / Recursos.
 @Composable
 fun DashboardScreen(
     alias: String,

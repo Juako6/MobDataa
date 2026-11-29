@@ -34,10 +34,7 @@ import com.example.mobdata.ui.theme.Teal
 import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.viewmodel.DbtViewModel
 
-// ==========================================
-// PANTALLA (RF03): diario de habilidades DBT (crear / editar)
-// La habilidad se selecciona desde el catálogo almacenado en Room.
-// ==========================================
+// Diario de habilidades DBT (crear / editar)
 @Composable
 fun FormularioDbtScreen(
     viewModel: DbtViewModel,

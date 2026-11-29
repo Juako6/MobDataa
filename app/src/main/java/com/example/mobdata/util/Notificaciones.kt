@@ -8,13 +8,7 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 
-// ==========================================
 // RECURSO NATIVO: notificaciones del dispositivo.
-// Confirma el guardado aunque el usuario salga de la app.
-// REGLA DE NEGOCIO: las alertas son neutrales y genéricas; nunca incluyen
-// emociones, habilidades ni términos sensibles, y se ocultan en la
-// pantalla de bloqueo (VISIBILITY_SECRET).
-// ==========================================
 object Notificaciones {
 
     private const val CANAL_ID = "canal_registro"

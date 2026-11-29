@@ -4,10 +4,7 @@ import com.example.mobdata.data.RegistroAnimo
 import com.example.mobdata.data.RegistroDbt
 import com.example.mobdata.data.RegistroNeurodesarrollo
 
-// ==========================================
 // Elemento unificado del historial: permite listar en una sola vista
-// registros de los distintos ámbitos y mostrar su detalle genérico.
-// ==========================================
 data class ItemHistorial(
     val ambito: Ambito,
     val id: Long,

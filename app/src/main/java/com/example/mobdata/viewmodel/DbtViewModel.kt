@@ -17,10 +17,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-// ==========================================
-// VIEWMODEL (RF03): diario de habilidades DBT (crear y editar).
-// La habilidad se elige desde el catálogo guardado en Room.
-// ==========================================
+// Diario de habilidades DBT (crear y editar).
 class DbtViewModel(app: Application) : AndroidViewModel(app) {
 
     private val repositorio = RegistroRepository(AppDatabase.obtener(app))

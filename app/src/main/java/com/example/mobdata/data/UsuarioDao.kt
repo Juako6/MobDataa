@@ -6,11 +6,7 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Update
 
-// ==========================================
-// DAO de usuarios (RF01).
-// Create -> insertar | Read -> obtenerPorAlias / contar
-// Update -> actualizar (cambio de contraseña)
-// ==========================================
+// DAO de usuarios .
 @Dao
 interface UsuarioDao {
 

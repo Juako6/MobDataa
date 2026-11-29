@@ -11,18 +11,12 @@ import kotlinx.coroutines.launch
 import java.net.SocketTimeoutException
 import java.net.UnknownHostException
 
-// ==========================================
 // VIEWMODEL de la funcionalidad "lista de usuarios" (API REST).
-// Expone un ÚNICO StateFlow<EstadoListaUsuarios> que la pantalla Compose
-// observa. Lanza la carga en init() y también con reintentar().
-//
-// Arquitectura:  Compose -> ViewModel -> Repository -> ApiService -> Retrofit -> API
-// ==========================================
 class UsuariosApiViewModel(
     private val repositorio: UsuariosRemotosRepository = UsuariosRemotosRepository()
 ) : ViewModel() {
 
-    // Backing mutable privado + exposición pública de solo lectura (StateFlow).
+    // Estado observable para la UI
     private val _estado = MutableStateFlow<EstadoListaUsuarios>(EstadoListaUsuarios.Cargando)
     val estado: StateFlow<EstadoListaUsuarios> = _estado.asStateFlow()
 
@@ -31,8 +25,7 @@ class UsuariosApiViewModel(
         cargarUsuarios()
     }
 
-    // Carga (y recarga) la lista: pasa a Cargando, ejecuta la petición en una
-    // corrutina del viewModelScope y traduce el resultado a Exito o Error.
+    // Carga los datos desde la API y maneja los estados
     fun cargarUsuarios() {
         _estado.value = EstadoListaUsuarios.Cargando
         viewModelScope.launch {
@@ -44,7 +37,7 @@ class UsuariosApiViewModel(
         }
     }
 
-    // Traduce la excepción técnica a un mensaje comprensible para el usuario.
+    // Mensaje de error amigable
     private fun mensajeError(e: Exception): String = when (e) {
         is UnknownHostException ->
             "Sin conexión al servidor. Revisa tu red e inténtalo de nuevo."

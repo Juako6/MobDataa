@@ -2,11 +2,7 @@ package com.example.mobdata.util
 
 import at.favre.lib.crypto.bcrypt.BCrypt
 
-// ==========================================
-// SEGURIDAD (RF01): hash de contraseñas con BCrypt.
-// La contraseña en claro nunca sale de esta clase ni se guarda:
-// solo se persiste el hash con sal generado en el dispositivo.
-// ==========================================
+// SEGURIDAD : hash de contraseñas con BCrypt.
 object Seguridad {
 
     // Costo del algoritmo (2^12 iteraciones): equilibrio razonable

@@ -49,10 +49,7 @@ import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.viewmodel.EstadoSync
 import com.example.mobdata.viewmodel.HistorialViewModel
 
-// ==========================================
-// PANTALLA: Historial cronológico de todos los registros guardados en Room,
-// filtrable por ámbito. Cada tarjeta navega al detalle (editar / eliminar).
-// ==========================================
+// Historial cronológico de todos los registros guardados en Room,
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun HistorialScreen(

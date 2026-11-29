@@ -56,11 +56,7 @@ import com.example.mobdata.ui.theme.Teal
 import com.example.mobdata.ui.theme.TextSecondary
 import com.example.mobdata.viewmodel.LoginViewModel
 
-// ==========================================
-// PANTALLA: acceso local con alias + contraseña (RF01).
-// Dos modos en la misma pantalla: INICIAR SESIÓN y CREAR CUENTA.
-// Toda la validación y el acceso a Room viven en LoginViewModel.
-// ==========================================
+// Acceso local con alias + contraseña .
 @Composable
 fun LoginScreen(
     viewModel: LoginViewModel = viewModel(),

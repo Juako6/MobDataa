@@ -7,13 +7,7 @@ import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 
-// ==========================================
 // BASE DE DATOS Room (singleton) — persistencia local en el dispositivo
-// v1: registros_animo
-// v2: + sincronizado en registros_animo, registros_neurodesarrollo,
-//       registros_dbt y catalogo_contenidos
-// v3: + usuarios (cuentas locales de acceso, RF01)
-// ==========================================
 @Database(
     entities = [
         RegistroAnimo::class,
